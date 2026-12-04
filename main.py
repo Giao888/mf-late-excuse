@@ -1,3 +1,7 @@
+"""The funniest late excuse, in one sentence — a make.fun entry.
+
+Writes the excuse line to entry.txt.
+"""
 import os
 
 TEXT = "Sorry I'm late — my alarm clock saw my calendar for today and filed for emotional damages."
